@@ -1,0 +1,7 @@
+classifier_resnet50/dataset/
+soybean-venv/
+yolov8_leaf_detector/data/
+*.pkl
+*.h5
+*.pt
+*.zip
